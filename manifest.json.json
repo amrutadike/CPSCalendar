@@ -1,16 +1,31 @@
 {
-  "name": "City Pride School App",
-  "short_name": "City Pride",
-  "start_url": "./index.html",
+  "background_color": "#ffffff",
+  "dir": "ltr",
   "display": "standalone",
-  "background_color": "#000000",
+  "name": "City Pride School",
+  "orientation": "portrait",
+  "scope": "/https://script.google.com/a/macros/cityprideschoolnigdi.org/s/AKfycbz4l42T6PdJ5bx_QyZg5Uyg6opBc8c8xKbFHcC8lqgnSKCD4kQcv54jb-T14BdhZ6un8A/exec",
+  "short_name": "CPSNMRPCalendar",
+  "start_url": "/https://amrutadike.github.io/CPSCalendar/",
   "theme_color": "#5c3317",
   "icons": [
     {
-      "src": "icon-512.png",
-      "sizes": "512x512",
+      "src": "https://amrutadike.github.io/CPSCalendar/apple-touch-icon.png",
       "type": "image/png",
-      "purpose": "any maskable"
+      "sizes": "1096x1125",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 1096,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
     }
+  ],
+  "id": "CPS",
+  "lang": "en",
+  "categories": [
+    "education"
   ]
 }
