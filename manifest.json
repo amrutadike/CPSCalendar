@@ -4,9 +4,9 @@
   "display": "standalone",
   "name": "City Pride School",
   "orientation": "portrait",
-  "scope": "/https://script.google.com/a/macros/cityprideschoolnigdi.org/s/AKfycbz4l42T6PdJ5bx_QyZg5Uyg6opBc8c8xKbFHcC8lqgnSKCD4kQcv54jb-T14BdhZ6un8A/exec",
+  "scope": "https://script.google.com/a/macros/cityprideschoolnigdi.org/s/AKfycbz4l42T6PdJ5bx_QyZg5Uyg6opBc8c8xKbFHcC8lqgnSKCD4kQcv54jb-T14BdhZ6un8A/exec",
   "short_name": "CPSNMRPCalendar",
-  "start_url": "/https://amrutadike.github.io/CPSCalendar/",
+  "start_url": "https://amrutadike.github.io/CPSCalendar/",
   "theme_color": "#5c3317",
   "icons": [
     {
